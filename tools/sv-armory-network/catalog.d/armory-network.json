@@ -16,6 +16,6 @@
   ],
   "isolation": {
     "kind": "downloaded-windows-files",
-    "prefix": "/usr/share/armory/network"
+    "prefix": "/usr/share/tools"
   }
 }
